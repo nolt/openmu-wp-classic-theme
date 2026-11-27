@@ -1,0 +1,16 @@
+/*
+Theme Name: OpenMU Classic
+Theme URI: https://github.com/MUnique/OpenMU
+Author: Nolt
+Description: A classic MU Online server portal for OpenMU game servers, dressed in the real Season 6 game interface: every panel is the game's character window, buttons are its stone buttons, the header is the Season 5 login screen with the MU logo, server news scroll by as an in-game [Notice], the server status fills the HUD's health and mana orbs, and item tooltips use the game's colours. A three-column front page (account and server | news | ranking and events) with sidebars on the inner pages. Ships the game client files the OpenMU WP Connect plugin needs for an armory that looks like the in-game inventory.
+Requires at least: 6.6
+Tested up to: 7.1
+Requires PHP: 8.1
+Version: 0.1.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: openmu-classic
+Tags: dark, full-site-editing, block-patterns, block-styles, custom-colors, editor-style, left-sidebar, right-sidebar, three-columns, translation-ready, wide-blocks
+*/
+
+/* All styles live in assets/css/classic.css (loaded by functions.php); this file only carries the theme header. */

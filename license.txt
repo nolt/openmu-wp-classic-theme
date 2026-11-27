@@ -1,0 +1,10 @@
+OpenMU Classic is distributed under the GNU General Public License, version 2 or later.
+The full text is in the LICENSE file at the root of the theme's repository and at
+https://www.gnu.org/licenses/gpl-2.0.html
+
+Fonts in assets/fonts/ (Cinzel, Noto Sans): SIL Open Font License 1.1, texts in assets/fonts/OFL-*.txt.
+
+Game graphics: assets/ui/, assets/img/ and openmu-client/ hold files of the MU Online game client
+(Data/Interface textures, the login screen art, class renders and item data), the same files the
+open-source MuMain client distributes. They belong to Webzen Inc. and are not covered by the GPL.
+MU Online is a trademark of Webzen Inc.; this theme is not affiliated with Webzen.

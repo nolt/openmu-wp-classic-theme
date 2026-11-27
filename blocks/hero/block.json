@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "openmu-classic/hero",
+	"title": "Classic: login screen header",
+	"category": "theme",
+	"description": "The game's login screen art with the MU logo, the site title, the tagline and buttons to the Download and Account pages.",
+	"textdomain": "openmu-classic",
+	"attributes": {
+		"art": { "type": "string", "enum": [ "s5", "knight" ], "default": "s5" },
+		"size": { "type": "string", "enum": [ "full", "slim" ], "default": "full" }
+	},
+	"supports": { "html": false, "inserter": true, "reusable": false, "align": [ "full" ] },
+	"editorScript": "openmu-classic-editor-blocks",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,940 @@
+# Copyright (C) 2026 Nolt
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenMU Classic 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/openmu-classic\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-27T06:46:21+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: openmu-classic\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "OpenMU Classic"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://github.com/MUnique/OpenMU"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "A classic MU Online server portal for OpenMU game servers, dressed in the real Season 6 game interface: every panel is the game's character window, buttons are its stone buttons, the header is the Season 5 login screen with the MU logo, server news scroll by as an in-game [Notice], the server status fills the HUD's health and mana orbs, and item tooltips use the game's colours. A three-column front page (account and server | news | ranking and events) with sidebars on the inner pages. Ships the game client files the OpenMU WP Connect plugin needs for an armory that looks like the in-game inventory."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Nolt"
+msgstr ""
+
+#: blocks/account/render.php:32
+#: inc/site-setup.php:30
+msgid "Account"
+msgstr ""
+
+#. translators: %s: login name of the player.
+#: blocks/account/render.php:38
+#, php-format
+msgid "Logged in as %s"
+msgstr ""
+
+#. translators: 1: character class, 2: character level.
+#: blocks/account/render.php:59
+#, php-format
+msgid "%1$s, level %2$s"
+msgstr ""
+
+#: blocks/account/render.php:70
+msgid "No characters yet: create one in the game."
+msgstr ""
+
+#: blocks/account/render.php:73
+#: blocks/hero/render.php:26
+msgid "My account"
+msgstr ""
+
+#: blocks/account/render.php:77
+msgid "Log out"
+msgstr ""
+
+#: blocks/account/render.php:82
+msgid "One account for the game and this site: log in to see your characters or change your password."
+msgstr ""
+
+#: blocks/account/render.php:84
+msgid "Log in"
+msgstr ""
+
+#: blocks/account/render.php:86
+msgid "Register"
+msgstr ""
+
+#: blocks/hero/render.php:23
+#: inc/site-setup.php:93
+msgid "Download the game"
+msgstr ""
+
+#: blocks/hero/render.php:27
+msgid "Create an account"
+msgstr ""
+
+#: blocks/hero/render.php:47
+#: patterns/header.php:22
+msgid "MU Online"
+msgstr ""
+
+#: blocks/notice/render.php:44
+msgctxt "system message prefix as in the game"
+msgid "[Notice]"
+msgstr ""
+
+#: blocks/notice/render.php:45
+msgid "Latest news"
+msgstr ""
+
+#: blocks/orbs/render.php:20
+msgid "The server orbs show live data from the OpenMU WP Connect plugin. Install and connect it to see them."
+msgstr ""
+
+#. translators: label under the number of players in game.
+#: blocks/orbs/render.php:36
+msgid "player online"
+msgid_plural "players online"
+msgstr[0] ""
+msgstr[1] ""
+
+#: blocks/orbs/render.php:41
+msgid "Online"
+msgstr ""
+
+#: blocks/orbs/render.php:41
+msgid "Offline"
+msgstr ""
+
+#: blocks/orbs/render.php:42
+msgid "server"
+msgstr ""
+
+#: inc/block-styles.php:31
+msgctxt "block style"
+msgid "Game window"
+msgstr ""
+
+#: inc/block-styles.php:32
+msgctxt "block style"
+msgid "Inset"
+msgstr ""
+
+#: inc/block-styles.php:33
+msgctxt "block style"
+msgid "Item tooltip"
+msgstr ""
+
+#: inc/block-styles.php:36
+msgctxt "block style"
+msgid "Gold"
+msgstr ""
+
+#: inc/block-styles.php:39
+msgctxt "block style"
+msgid "Ornament"
+msgstr ""
+
+#: inc/block-styles.php:42
+msgctxt "block style"
+msgid "Notice"
+msgstr ""
+
+#: inc/block-styles.php:45
+msgctxt "block style"
+msgid "Jewels"
+msgstr ""
+
+#: inc/block-styles.php:48
+msgctxt "block style"
+msgid "Framed"
+msgstr ""
+
+#: inc/block-styles.php:51
+msgctxt "block style"
+msgid "Game table"
+msgstr ""
+
+#: inc/block-styles.php:73
+msgctxt "pattern category"
+msgid "MU Online"
+msgstr ""
+
+#: inc/blocks.php:87
+msgid "Strength and the sword"
+msgstr ""
+
+#: inc/blocks.php:88
+msgid "Magic of the elements"
+msgstr ""
+
+#: inc/blocks.php:89
+msgid "The bow and blessings"
+msgstr ""
+
+#: inc/blocks.php:90
+msgid "Sword and magic"
+msgstr ""
+
+#: inc/blocks.php:91
+msgid "Command and the raven"
+msgstr ""
+
+#: inc/blocks.php:92
+msgid "Curses and summons"
+msgstr ""
+
+#: inc/blocks.php:93
+msgid "Bare-handed fighting"
+msgstr ""
+
+#: inc/site-setup.php:22
+msgid "Home"
+msgstr ""
+
+#: inc/site-setup.php:23
+#: patterns/front-news.php:20
+#: patterns/list-head-home.php:14
+msgid "News"
+msgstr ""
+
+#: inc/site-setup.php:24
+msgid "Download"
+msgstr ""
+
+#: inc/site-setup.php:25
+msgid "Ranking"
+msgstr ""
+
+#: inc/site-setup.php:26
+#: patterns/sidebar-right.php:34
+msgid "Events"
+msgstr ""
+
+#: inc/site-setup.php:27
+msgid "Armory"
+msgstr ""
+
+#: inc/site-setup.php:28
+msgid "Mini games"
+msgstr ""
+
+#: inc/site-setup.php:29
+msgid "Commands"
+msgstr ""
+
+#: inc/site-setup.php:81
+msgid "Download the full game package, or only the launcher, which fetches and updates the game for you."
+msgstr ""
+
+#: inc/site-setup.php:82
+msgid "Unpack it into any folder and start the launcher; it checks the game files on every start."
+msgstr ""
+
+#: inc/site-setup.php:83
+msgid "Create your account on the Account page, log in and pick your class."
+msgstr ""
+
+#: inc/site-setup.php:95
+msgid "Launcher only"
+msgstr ""
+
+#: inc/site-setup.php:113
+#: inc/site-setup.php:150
+msgid "Character"
+msgstr ""
+
+#: inc/site-setup.php:115
+msgctxt "chat command usage: translate only the words in angle brackets"
+msgid "/add <stat> <points>"
+msgstr ""
+
+#: inc/site-setup.php:115
+msgid "Spends free points on one stat: str, agi, vit, ene, or cmd (Command, Dark Lord only). Example: /add str 50."
+msgstr ""
+
+#: inc/site-setup.php:116
+msgid "Clears your killer status; the server may charge zen for it."
+msgstr ""
+
+#: inc/site-setup.php:117
+msgid "Keeps your character levelling while you are offline."
+msgstr ""
+
+#: inc/site-setup.php:121
+msgid "Chat"
+msgstr ""
+
+#: inc/site-setup.php:123
+msgctxt "chat command usage: translate only the words in angle brackets"
+msgid "/post <text>"
+msgstr ""
+
+#: inc/site-setup.php:123
+msgid "A message to every player on this game server."
+msgstr ""
+
+#: inc/site-setup.php:124
+msgctxt "chat command usage: translate only the words in angle brackets"
+msgid "/world <text>"
+msgstr ""
+
+#: inc/site-setup.php:124
+msgid "A message to the players of all game servers."
+msgstr ""
+
+#: inc/site-setup.php:125
+msgctxt "chat command usage: translate only the words in angle brackets"
+msgid "~<text>"
+msgstr ""
+
+#: inc/site-setup.php:125
+msgid "Party chat."
+msgstr ""
+
+#: inc/site-setup.php:126
+msgctxt "chat command usage: translate only the words in angle brackets"
+msgid "@<text>"
+msgstr ""
+
+#: inc/site-setup.php:126
+msgid "Guild chat."
+msgstr ""
+
+#: inc/site-setup.php:127
+msgctxt "chat command usage: translate only the words in angle brackets"
+msgid "@@<text>"
+msgstr ""
+
+#: inc/site-setup.php:127
+msgid "Alliance chat."
+msgstr ""
+
+#: inc/site-setup.php:131
+msgid "Travel and guilds"
+msgstr ""
+
+#: inc/site-setup.php:133
+msgctxt "chat command usage: translate only the words in angle brackets"
+msgid "/move <map>"
+msgstr ""
+
+#: inc/site-setup.php:133
+msgid "Warps you to a map, like the Move window (M). Some maps need a level or zen."
+msgstr ""
+
+#: inc/site-setup.php:134
+msgctxt "chat command usage: translate only the words in angle brackets"
+msgid "/war <guild>"
+msgstr ""
+
+#: inc/site-setup.php:134
+msgid "Guild masters challenge another guild to a guild war."
+msgstr ""
+
+#: inc/site-setup.php:135
+msgctxt "chat command usage: translate only the words in angle brackets"
+msgid "/battlesoccer <guild>"
+msgstr ""
+
+#: inc/site-setup.php:135
+msgid "Guild masters challenge another guild to Battle Soccer."
+msgstr ""
+
+#: inc/site-setup.php:139
+#: inc/site-setup.php:161
+msgid "Help"
+msgstr ""
+
+#: inc/site-setup.php:141
+msgid "Every command this server has turned on."
+msgstr ""
+
+#: inc/site-setup.php:142
+msgctxt "chat command usage: translate only the words in angle brackets"
+msgid "/help <command>"
+msgstr ""
+
+#: inc/site-setup.php:142
+msgid "How to use one command."
+msgstr ""
+
+#: inc/site-setup.php:143
+msgctxt "chat command usage: translate only the words in angle brackets"
+msgid "/language <code>"
+msgstr ""
+
+#: inc/site-setup.php:143
+msgid "The language of the server messages; without a code it lists the languages."
+msgstr ""
+
+#: inc/site-setup.php:144
+msgid "Items that wait for room in your inventory."
+msgstr ""
+
+#: inc/site-setup.php:145
+msgid "Links your account to the server's Discord, when the server has one connected."
+msgstr ""
+
+#: inc/site-setup.php:151
+msgid "Inventory"
+msgstr ""
+
+#: inc/site-setup.php:152
+msgid "Move"
+msgstr ""
+
+#: inc/site-setup.php:153
+msgid "Party"
+msgstr ""
+
+#: inc/site-setup.php:154
+msgid "Guild"
+msgstr ""
+
+#: inc/site-setup.php:155
+msgid "Friends"
+msgstr ""
+
+#: inc/site-setup.php:156
+msgid "Quests"
+msgstr ""
+
+#: inc/site-setup.php:157
+msgid "Master skill tree"
+msgstr ""
+
+#: inc/site-setup.php:158
+msgid "Command window"
+msgstr ""
+
+#: inc/site-setup.php:159
+msgid "MU Helper"
+msgstr ""
+
+#: inc/site-setup.php:160
+msgid "Mini map"
+msgstr ""
+
+#: inc/site-setup.php:165
+msgid "Commands are typed in the chat: press Enter, type the command and press Enter again. Words in angle brackets are yours to fill in."
+msgstr ""
+
+#: inc/site-setup.php:181
+msgid "Hotkeys"
+msgstr ""
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr ""
+
+#: patterns/footer.php
+msgctxt "Pattern description"
+msgid "The silver ornament, the copyright of the game's owner and the OpenMU credit."
+msgstr ""
+
+#. translators: %s: link to the OpenMU project.
+#: patterns/footer.php:15
+#, php-format
+msgid "MU Online is a trademark of Webzen Inc.; the game graphics on this site belong to Webzen. This server runs on %s."
+msgstr ""
+
+#: patterns/front-classes.php
+msgctxt "Pattern title"
+msgid "Classes window"
+msgstr ""
+
+#: patterns/front-classes.php
+msgctxt "Pattern description"
+msgid "A full-width game window with the seven classes of the game."
+msgstr ""
+
+#: patterns/front-classes.php:16
+msgid "Choose your class"
+msgstr ""
+
+#: patterns/front-news.php
+msgctxt "Pattern title"
+msgid "Front page news"
+msgstr ""
+
+#: patterns/front-news.php
+msgctxt "Pattern description"
+msgid "The News window of the front page: the newest post large with its picture, three more below, a button to all news; then the class roster window."
+msgstr ""
+
+#: patterns/front-news.php:34
+#: patterns/post-list.php:25
+msgid "Read more »"
+msgstr ""
+
+#: patterns/front-news.php:42
+msgid "No news yet."
+msgstr ""
+
+#: patterns/front-news.php:65
+msgid "All news"
+msgstr ""
+
+#: patterns/game-window.php
+msgctxt "Pattern title"
+msgid "Game window"
+msgstr ""
+
+#: patterns/game-window.php
+msgctxt "Pattern description"
+msgid "A window of the game with a title and text. The first heading becomes the title in the frame."
+msgstr ""
+
+#: patterns/game-window.php:16
+msgid "Window title"
+msgstr ""
+
+#: patterns/game-window.php:19
+msgid "Write anything here: the window grows with its content."
+msgstr ""
+
+#: patterns/header.php
+msgctxt "Pattern title"
+msgid "Header"
+msgstr ""
+
+#: patterns/header.php
+msgctxt "Pattern description"
+msgid "Top bar: small MU logo and site title, the menu (the site's pages until you build a menu) and the Play now button to the Download page."
+msgstr ""
+
+#: patterns/header.php:31
+msgid "Play now"
+msgstr ""
+
+#: patterns/item-tooltip.php
+msgctxt "Pattern title"
+msgid "Item tooltip"
+msgstr ""
+
+#: patterns/item-tooltip.php
+msgctxt "Pattern description"
+msgid "An item description like in the game's inventory: name in excellent green, base values in white, options in blue. Change the lines and their colours (palette: game colours) as you like."
+msgstr ""
+
+#: patterns/item-tooltip.php:19
+msgid "One-handed damage: 168 ~ 179"
+msgstr ""
+
+#: patterns/item-tooltip.php:19
+msgid "Attack speed: 50"
+msgstr ""
+
+#: patterns/item-tooltip.php:22
+msgid "Luck (critical damage rate +5%)"
+msgstr ""
+
+#: patterns/item-tooltip.php:22
+msgid "Additional damage +16"
+msgstr ""
+
+#: patterns/item-tooltip.php:22
+msgid "Excellent damage rate +10%"
+msgstr ""
+
+#: patterns/list-head-archive.php
+msgctxt "Pattern title"
+msgid "Archive heading"
+msgstr ""
+
+#: patterns/list-head-archive.php
+msgctxt "Pattern description"
+msgid "Window title of a category, tag, author or date archive, with its description."
+msgstr ""
+
+#: patterns/list-head-home.php
+msgctxt "Pattern title"
+msgid "News list heading"
+msgstr ""
+
+#: patterns/list-head-home.php
+msgctxt "Pattern description"
+msgid "Window title of the news list."
+msgstr ""
+
+#: patterns/list-head-search.php
+msgctxt "Pattern title"
+msgid "Search heading"
+msgstr ""
+
+#: patterns/list-head-search.php
+msgctxt "Pattern description"
+msgid "Window title of the search results and the search field."
+msgstr ""
+
+#: patterns/list-head-search.php:14
+#: patterns/page-404.php:21
+msgid "Search"
+msgstr ""
+
+#: patterns/list-head-search.php:14
+#: patterns/page-404.php:21
+msgid "Search the news…"
+msgstr ""
+
+#: patterns/notice-line.php
+msgctxt "Pattern title"
+msgid "Notice"
+msgstr ""
+
+#: patterns/notice-line.php
+msgctxt "Pattern description"
+msgid "A single yellow system message, like \"[Notice]\" in the game chat."
+msgstr ""
+
+#: patterns/notice-line.php:14
+msgid "Blood Castle opens in 15 minutes. Do not forget your Cloak of Invisibility!"
+msgstr ""
+
+#: patterns/page-404.php
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr ""
+
+#: patterns/page-404.php
+msgctxt "Pattern description"
+msgid "A game message window for addresses that lead nowhere, with a search field."
+msgstr ""
+
+#: patterns/page-404.php:16
+msgid "Page not found"
+msgstr ""
+
+#: patterns/page-404.php:19
+msgid "You cannot move to this place. The page may have been moved or removed."
+msgstr ""
+
+#: patterns/page-404.php:24
+msgid "Back to the front page"
+msgstr ""
+
+#: patterns/post-list.php
+msgctxt "Pattern title"
+msgid "Post list"
+msgstr ""
+
+#: patterns/post-list.php
+msgctxt "Pattern description"
+msgid "The posts of the current list (news, archive, search) with picture, category, date and excerpt, then the page numbers."
+msgstr ""
+
+#: patterns/post-list.php:36
+msgid "Nothing found here."
+msgstr ""
+
+#: patterns/sidebar-left.php
+msgctxt "Pattern title"
+msgid "Left sidebar"
+msgstr ""
+
+#: patterns/sidebar-left.php
+msgctxt "Pattern description"
+msgid "Two game windows: Account (the openmu-classic/account block: Log in and Register for visitors, the characters and Log out for a logged-in player) and Server (live orbs and the server's rates; edit the rates in the Site Editor)."
+msgstr ""
+
+#: patterns/sidebar-left.php:19
+msgid "Server"
+msgstr ""
+
+#: patterns/sidebar-left.php:24
+msgid "Version"
+msgstr ""
+
+#: patterns/sidebar-left.php:25
+msgid "Experience"
+msgstr ""
+
+#: patterns/sidebar-left.php:26
+msgid "Item drop"
+msgstr ""
+
+#: patterns/sidebar-left.php:27
+msgid "Max level"
+msgstr ""
+
+#: patterns/sidebar-right.php
+msgctxt "Pattern title"
+msgid "Right sidebar"
+msgstr ""
+
+#: patterns/sidebar-right.php
+msgctxt "Pattern description"
+msgid "Two game windows: the top five characters and the next events (both from OpenMU WP Connect), each with a link to its full page."
+msgstr ""
+
+#: patterns/sidebar-right.php:21
+msgid "Top players"
+msgstr ""
+
+#: patterns/sidebar-right.php:26
+msgid "Full ranking »"
+msgstr ""
+
+#: patterns/sidebar-right.php:39
+msgid "All events »"
+msgstr ""
+
+#: assets/js/editor-blocks.js:30
+msgid "Settings"
+msgstr ""
+
+#: assets/js/editor-blocks.js:41
+msgid "Art"
+msgstr ""
+
+#: assets/js/editor-blocks.js:44
+msgid "Login screen"
+msgstr ""
+
+#: assets/js/editor-blocks.js:45
+msgid "Knight"
+msgstr ""
+
+#: assets/js/editor-blocks.js:51
+msgid "Size"
+msgstr ""
+
+#: assets/js/editor-blocks.js:54
+msgid "Full (front page)"
+msgstr ""
+
+#: assets/js/editor-blocks.js:55
+msgid "Slim (inner pages)"
+msgstr ""
+
+#: assets/js/editor-blocks.js:64
+msgid "Number of news"
+msgstr ""
+
+#: assets/js/editor-blocks.js:75
+msgid "Players for a full orb"
+msgstr ""
+
+#: blocks/account/block.json
+msgctxt "block title"
+msgid "Classic: account window"
+msgstr ""
+
+#: blocks/account/block.json
+msgctxt "block description"
+msgid "A game window for the player account: Log in and Register for visitors; the login name, the characters and Log out for a logged-in player (the OpenMU WP Connect session). Links to the page with the slug \"account\"; hidden when there is no such page."
+msgstr ""
+
+#: blocks/hero/block.json
+msgctxt "block title"
+msgid "Classic: login screen header"
+msgstr ""
+
+#: blocks/hero/block.json
+msgctxt "block description"
+msgid "The game's login screen art with the MU logo, the site title, the tagline and buttons to the Download and Account pages."
+msgstr ""
+
+#: blocks/notice/block.json
+msgctxt "block title"
+msgid "Classic: notice line"
+msgstr ""
+
+#: blocks/notice/block.json
+msgctxt "block description"
+msgid "A yellow \"[Notice]\" line like the game's system messages, showing the titles of the latest news one after another."
+msgstr ""
+
+#: blocks/orbs/block.json
+msgctxt "block title"
+msgid "Classic: server orbs"
+msgstr ""
+
+#: blocks/orbs/block.json
+msgctxt "block description"
+msgid "The server status as the game's health and mana orbs: the red orb fills with the players in game (out of the capacity you set), the blue one shows whether the server is online. Needs the OpenMU WP Connect plugin."
+msgstr ""
+
+#: blocks/roster/block.json
+msgctxt "block title"
+msgid "Classic: class roster"
+msgstr ""
+
+#: blocks/roster/block.json
+msgctxt "block description"
+msgid "The seven classes of the game side by side, with their renders from the game client and a line about each."
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Abyss (page)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Stone (windows)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Slate (insets)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Parchment (text)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ash (quiet text)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Silver (frames)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Gold (titles, links)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "White (item names)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Excellent green (game)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Option blue (game)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Notice yellow (game)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Requirement red (game)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Socket purple (game)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Party orange (game)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ancient set blue (game)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Harmony gold (game; plugin captions)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Muted (plugin blocks, same as Ash)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Base (plugin blocks, same as Stone)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Base deep (plugin blocks, same as Abyss)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Contrast (plugin blocks, same as Parchment)"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Cinzel (headings)"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Noto Sans (text)"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Left sidebar (account and server)"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Right sidebar (ranking and events)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Wide window (no sidebars)"
+msgstr ""

@@ -1,0 +1,134 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"defaultDuotone": false,
+			"palette": [
+				{ "slug": "abyss", "name": "Abyss (page)", "color": "#0b0a09" },
+				{ "slug": "stone", "name": "Stone (windows)", "color": "#1d1b19" },
+				{ "slug": "slate", "name": "Slate (insets)", "color": "#2a2724" },
+				{ "slug": "parchment", "name": "Parchment (text)", "color": "#d8d1c3" },
+				{ "slug": "ash", "name": "Ash (quiet text)", "color": "#a39a8b" },
+				{ "slug": "silver", "name": "Silver (frames)", "color": "#b9bec4" },
+				{ "slug": "gold", "name": "Gold (titles, links)", "color": "#e8c56f" },
+				{ "slug": "white", "name": "White (item names)", "color": "#ffffff" },
+				{ "slug": "excellent", "name": "Excellent green (game)", "color": "#1aff80" },
+				{ "slug": "option", "name": "Option blue (game)", "color": "#80b3ff" },
+				{ "slug": "notice", "name": "Notice yellow (game)", "color": "#ffcc1a" },
+				{ "slug": "requirement", "name": "Requirement red (game)", "color": "#ff5a3c" },
+				{ "slug": "socket", "name": "Socket purple (game)", "color": "#ff1aff" },
+				{ "slug": "party", "name": "Party orange (game)", "color": "#e66b0a" },
+				{ "slug": "set-blue", "name": "Ancient set blue (game)", "color": "#0b2f6b" },
+				{ "slug": "ancient", "name": "Harmony gold (game; plugin captions)", "color": "#e2c15e" },
+				{ "slug": "muted", "name": "Muted (plugin blocks, same as Ash)", "color": "#a39a8b" },
+				{ "slug": "base", "name": "Base (plugin blocks, same as Stone)", "color": "#1d1b19" },
+				{ "slug": "base-deep", "name": "Base deep (plugin blocks, same as Abyss)", "color": "#0b0a09" },
+				{ "slug": "contrast", "name": "Contrast (plugin blocks, same as Parchment)", "color": "#d8d1c3" }
+			]
+		},
+		"layout": {
+			"contentSize": "760px",
+			"wideSize": "1240px"
+		},
+		"spacing": {
+			"units": [ "px", "rem", "em", "%", "vw", "vh" ]
+		},
+		"typography": {
+			"fluid": true,
+			"defaultFontSizes": false,
+			"fontFamilies": [
+				{
+					"slug": "heading",
+					"name": "Cinzel (headings)",
+					"fontFamily": "Cinzel, \"Trajan Pro\", Georgia, serif",
+					"fontFace": [
+						{ "fontFamily": "Cinzel", "fontStyle": "normal", "fontWeight": "400 900", "fontDisplay": "swap", "src": [ "file:./assets/fonts/cinzel.woff2" ] }
+					]
+				},
+				{
+					"slug": "body",
+					"name": "Noto Sans (text)",
+					"fontFamily": "\"Noto Sans\", Tahoma, Verdana, sans-serif",
+					"fontFace": [
+						{ "fontFamily": "Noto Sans", "fontStyle": "normal", "fontWeight": "100 900", "fontDisplay": "swap", "src": [ "file:./assets/fonts/noto-sans.woff2" ] }
+					]
+				}
+			],
+			"fontSizes": [
+				{ "slug": "small", "name": "Small", "size": "0.8125rem" },
+				{ "slug": "medium", "name": "Medium", "size": "0.9375rem" },
+				{ "slug": "large", "name": "Large", "size": "1.25rem", "fluid": { "min": "1.125rem", "max": "1.25rem" } },
+				{ "slug": "x-large", "name": "Extra large", "size": "1.75rem", "fluid": { "min": "1.375rem", "max": "1.75rem" } },
+				{ "slug": "xx-large", "name": "Huge", "size": "2.75rem", "fluid": { "min": "1.875rem", "max": "2.75rem" } }
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var:preset|color|abyss",
+			"text": "var:preset|color|parchment"
+		},
+		"typography": {
+			"fontFamily": "var:preset|font-family|body",
+			"fontSize": "var:preset|font-size|medium",
+			"lineHeight": "1.6"
+		},
+		"spacing": {
+			"blockGap": "1rem",
+			"padding": { "left": "14px", "right": "14px" }
+		},
+		"elements": {
+			"link": {
+				"color": { "text": "var:preset|color|gold" },
+				":hover": { "color": { "text": "#fff0b8" } }
+			},
+			"heading": {
+				"typography": { "fontFamily": "var:preset|font-family|heading", "fontWeight": "700", "lineHeight": "1.25" },
+				"color": { "text": "#f0e6cc" }
+			},
+			"h1": { "typography": { "fontSize": "var:preset|font-size|xx-large" } },
+			"h2": { "typography": { "fontSize": "var:preset|font-size|x-large" } },
+			"h3": { "typography": { "fontSize": "var:preset|font-size|large" } },
+			"h4": { "typography": { "fontSize": "1.0625rem" } },
+			"h5": { "typography": { "fontSize": "var:preset|font-size|medium" } },
+			"h6": { "typography": { "fontSize": "var:preset|font-size|small", "letterSpacing": "0.08em", "textTransform": "uppercase" } },
+			"button": {
+				"typography": { "fontFamily": "var:preset|font-family|body", "fontSize": "0.8125rem", "fontWeight": "600" },
+				"color": { "text": "#ece5d3", "background": "transparent" }
+			},
+			"caption": {
+				"color": { "text": "var:preset|color|ash" },
+				"typography": { "fontSize": "var:preset|font-size|small" }
+			}
+		},
+		"blocks": {
+			"core/site-title": {
+				"typography": { "fontFamily": "var:preset|font-family|heading", "fontWeight": "700", "letterSpacing": "0.06em" }
+			},
+			"core/post-title": {
+				"typography": { "fontFamily": "var:preset|font-family|heading" }
+			},
+			"core/post-date": {
+				"color": { "text": "var:preset|color|ash" },
+				"typography": { "fontSize": "var:preset|font-size|small" }
+			},
+			"core/code": {
+				"typography": { "fontFamily": "ui-monospace, \"DejaVu Sans Mono\", Menlo, monospace", "fontSize": "0.875rem" }
+			}
+		}
+	},
+	"templateParts": [
+		{ "name": "header", "title": "Header", "area": "header" },
+		{ "name": "footer", "title": "Footer", "area": "footer" },
+		{ "name": "sidebar-left", "title": "Left sidebar (account and server)", "area": "uncategorized" },
+		{ "name": "sidebar-right", "title": "Right sidebar (ranking and events)", "area": "uncategorized" }
+	],
+	"customTemplates": [
+		{ "name": "page-wide", "title": "Wide window (no sidebars)", "postTypes": [ "page" ] }
+	]
+}

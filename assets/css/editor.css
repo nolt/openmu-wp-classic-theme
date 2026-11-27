@@ -1,0 +1,13 @@
+/*
+ * OpenMU Classic - editor-only additions (the editor also loads classic.css, so it looks like the site).
+ *
+ * The theme blocks are server-rendered; the editor shows them via the block's server preview or as
+ * a placeholder. These rules keep the sticky top bar and the hero from covering the editing canvas.
+ */
+.editor-styles-wrapper .cls-topbar { position: relative; top: auto; }
+.editor-styles-wrapper .cls-hero__title, .editor-styles-wrapper .cls-hero__name,
+.editor-styles-wrapper .cls-hero__tagline, .editor-styles-wrapper .cls-hero__buttons { animation: none; }
+/* The notice line shows all messages in the editor (no script there). */
+.editor-styles-wrapper .cls-notice__item { opacity: 1; visibility: visible; }
+/* Empty groups with the window style still show their frame while being filled. */
+.editor-styles-wrapper .is-style-mu-window:empty { min-height: 140px; }

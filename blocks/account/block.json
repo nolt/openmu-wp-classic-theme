@@ -1,0 +1,12 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "openmu-classic/account",
+	"title": "Classic: account window",
+	"category": "theme",
+	"description": "A game window for the player account: Log in and Register for visitors; the login name, the characters and Log out for a logged-in player (the OpenMU WP Connect session). Links to the page with the slug \"account\"; hidden when there is no such page.",
+	"textdomain": "openmu-classic",
+	"supports": { "html": false, "inserter": true, "reusable": false },
+	"editorScript": "openmu-classic-editor-blocks",
+	"render": "file:./render.php"
+}

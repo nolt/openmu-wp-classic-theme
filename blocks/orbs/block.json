@@ -1,0 +1,15 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "openmu-classic/orbs",
+	"title": "Classic: server orbs",
+	"category": "theme",
+	"description": "The server status as the game's health and mana orbs: the red orb fills with the players in game (out of the capacity you set), the blue one shows whether the server is online. Needs the OpenMU WP Connect plugin.",
+	"textdomain": "openmu-classic",
+	"attributes": {
+		"capacity": { "type": "integer", "default": 500, "minimum": 1 }
+	},
+	"supports": { "html": false, "inserter": true, "reusable": false },
+	"editorScript": "openmu-classic-editor-blocks",
+	"render": "file:./render.php"
+}

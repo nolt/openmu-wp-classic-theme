@@ -1,0 +1,15 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "openmu-classic/notice",
+	"title": "Classic: notice line",
+	"category": "theme",
+	"description": "A yellow \"[Notice]\" line like the game's system messages, showing the titles of the latest news one after another.",
+	"textdomain": "openmu-classic",
+	"attributes": {
+		"count": { "type": "integer", "default": 4, "minimum": 1, "maximum": 8 }
+	},
+	"supports": { "html": false, "inserter": true, "reusable": false, "align": [ "wide", "full" ] },
+	"editorScript": "openmu-classic-editor-blocks",
+	"render": "file:./render.php"
+}

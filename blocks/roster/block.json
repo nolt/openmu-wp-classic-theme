@@ -1,0 +1,13 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "openmu-classic/roster",
+	"title": "Classic: class roster",
+	"category": "theme",
+	"description": "The seven classes of the game side by side, with their renders from the game client and a line about each.",
+	"textdomain": "openmu-classic",
+	"attributes": {},
+	"supports": { "html": false, "inserter": true, "reusable": false, "align": [ "wide", "full" ] },
+	"editorScript": "openmu-classic-editor-blocks",
+	"render": "file:./render.php"
+}
