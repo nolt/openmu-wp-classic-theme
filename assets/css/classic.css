@@ -236,6 +236,40 @@ body {
 .is-style-item-tooltip > :first-child { margin-top: 0; font-weight: 700; font-size: 0.875rem; }
 .is-style-item-tooltip > :last-child { margin-bottom: 0; }
 
+/* Numbered steps: each child group is a step with its number in a round silver-rimmed medallion,
+ * like the client's round buttons. A CSS counter, so reordering steps renumbers them. */
+.is-style-steps { counter-reset: cls-step; }
+.is-style-steps > * {
+	counter-increment: cls-step;
+	position: relative;
+	min-height: 2.5rem;
+	padding-left: 3.4rem;
+}
+.is-style-steps > *::before {
+	content: counter(cls-step);
+	position: absolute;
+	top: 0;
+	left: 0;
+	display: grid;
+	place-items: center;
+	width: 2.5rem;
+	height: 2.5rem;
+	box-sizing: border-box;
+	border: 2px solid var(--cls-silver);
+	border-radius: 50%;
+	background: radial-gradient(circle at 35% 30%, #3a332a, var(--cls-abyss) 70%);
+	box-shadow: inset 0 0 0 1px #000, 0 0 0 1px #000, 0 0 10px rgb(232 197 111 / 25%);
+	color: var(--cls-gold);
+	font: 700 1.125rem/1 var(--cls-head);
+	text-shadow: 0 1px 0 #000;
+}
+.is-style-steps > * > :first-child { margin-top: 0.35rem; }
+.is-style-steps > * > :last-child { margin-bottom: 0; }
+
+/* Download options pattern: the buttons of all insets in a row sit at the same height. */
+.cls-download > .is-style-mu-inset { display: flex; flex-direction: column; }
+.cls-download > .is-style-mu-inset > .wp-block-buttons { margin-top: auto; padding-top: 0.6rem; }
+
 /* Notice paragraph: the game's yellow system message. */
 p.is-style-notice {
 	padding: 0.45em 0.9em;

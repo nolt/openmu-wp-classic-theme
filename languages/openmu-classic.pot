@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-27T06:46:21+00:00\n"
+"POT-Creation-Date: 2026-11-27T12:36:01+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: openmu-classic\n"
@@ -34,45 +34,45 @@ msgstr ""
 msgid "Nolt"
 msgstr ""
 
-#: blocks/account/render.php:32
+#: blocks/account/render.php:38
 #: inc/site-setup.php:30
 msgid "Account"
 msgstr ""
 
 #. translators: %s: login name of the player.
-#: blocks/account/render.php:38
+#: blocks/account/render.php:44
 #, php-format
 msgid "Logged in as %s"
 msgstr ""
 
 #. translators: 1: character class, 2: character level.
-#: blocks/account/render.php:59
+#: blocks/account/render.php:65
 #, php-format
 msgid "%1$s, level %2$s"
 msgstr ""
 
-#: blocks/account/render.php:70
+#: blocks/account/render.php:76
 msgid "No characters yet: create one in the game."
 msgstr ""
 
-#: blocks/account/render.php:73
+#: blocks/account/render.php:79
 #: blocks/hero/render.php:26
 msgid "My account"
 msgstr ""
 
-#: blocks/account/render.php:77
+#: blocks/account/render.php:83
 msgid "Log out"
 msgstr ""
 
-#: blocks/account/render.php:82
+#: blocks/account/render.php:88
 msgid "One account for the game and this site: log in to see your characters or change your password."
 msgstr ""
 
-#: blocks/account/render.php:84
+#: blocks/account/render.php:90
 msgid "Log in"
 msgstr ""
 
-#: blocks/account/render.php:86
+#: blocks/account/render.php:92
 msgid "Register"
 msgstr ""
 
@@ -122,52 +122,57 @@ msgstr ""
 msgid "server"
 msgstr ""
 
-#: inc/block-styles.php:31
+#: inc/block-styles.php:33
 msgctxt "block style"
 msgid "Game window"
 msgstr ""
 
-#: inc/block-styles.php:32
+#: inc/block-styles.php:34
 msgctxt "block style"
 msgid "Inset"
 msgstr ""
 
-#: inc/block-styles.php:33
+#: inc/block-styles.php:35
 msgctxt "block style"
 msgid "Item tooltip"
 msgstr ""
 
 #: inc/block-styles.php:36
 msgctxt "block style"
-msgid "Gold"
+msgid "Numbered steps"
 msgstr ""
 
 #: inc/block-styles.php:39
 msgctxt "block style"
-msgid "Ornament"
+msgid "Gold"
 msgstr ""
 
 #: inc/block-styles.php:42
 msgctxt "block style"
-msgid "Notice"
+msgid "Ornament"
 msgstr ""
 
 #: inc/block-styles.php:45
 msgctxt "block style"
-msgid "Jewels"
+msgid "Notice"
 msgstr ""
 
 #: inc/block-styles.php:48
 msgctxt "block style"
-msgid "Framed"
+msgid "Jewels"
 msgstr ""
 
 #: inc/block-styles.php:51
 msgctxt "block style"
+msgid "Framed"
+msgstr ""
+
+#: inc/block-styles.php:54
+msgctxt "block style"
 msgid "Game table"
 msgstr ""
 
-#: inc/block-styles.php:73
+#: inc/block-styles.php:76
 msgctxt "pattern category"
 msgid "MU Online"
 msgstr ""
@@ -434,6 +439,74 @@ msgstr ""
 
 #: inc/site-setup.php:181
 msgid "Hotkeys"
+msgstr ""
+
+#: patterns/download-options.php
+msgctxt "Pattern title"
+msgid "Download options"
+msgstr ""
+
+#: patterns/download-options.php
+msgctxt "Pattern description"
+msgid "One inset per way to get the game: the launcher (Linux and Windows) and the full client for Linux and for Windows. Put your download address on each button and delete the options you don't offer."
+msgstr ""
+
+#: patterns/download-options.php:15
+msgid "Pick one. All of them connect to the same server."
+msgstr ""
+
+#: patterns/download-options.php:22
+msgid "Launcher"
+msgstr ""
+
+#: patterns/download-options.php:25
+msgid "Installs the game and keeps it up to date"
+msgstr ""
+
+#: patterns/download-options.php:25
+msgid "System: Linux and Windows"
+msgstr ""
+
+#: patterns/download-options.php:28
+msgid "Recommended for most players"
+msgstr ""
+
+#: patterns/download-options.php:33
+msgid "Download the launcher"
+msgstr ""
+
+#: patterns/download-options.php:42
+msgid "Full client: Linux"
+msgstr ""
+
+#: patterns/download-options.php:45
+#: patterns/download-options.php:65
+msgid "The whole game in one archive"
+msgstr ""
+
+#: patterns/download-options.php:45
+msgid "System: 64-bit Linux"
+msgstr ""
+
+#: patterns/download-options.php:48
+#: patterns/download-options.php:68
+msgid "For players who update by hand"
+msgstr ""
+
+#: patterns/download-options.php:53
+msgid "Download for Linux"
+msgstr ""
+
+#: patterns/download-options.php:62
+msgid "Full client: Windows"
+msgstr ""
+
+#: patterns/download-options.php:65
+msgid "System: Windows 10 or newer"
+msgstr ""
+
+#: patterns/download-options.php:73
+msgid "Download for Windows"
 msgstr ""
 
 #: patterns/footer.php

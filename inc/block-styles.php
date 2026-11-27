@@ -8,6 +8,8 @@
  * - Group "Inset": the game's table frame (dark field with a thin silver edge).
  * - Group "Item tooltip": black box with centred lines, like an item description in game;
  *   colour the lines with the palette's game colours (Excellent green, Option blue ...).
+ * - Group "Numbered steps": every group inside it gets a gold number in a round medallion
+ *   (1, 2, 3 ...); steps can be added or reordered and the numbers follow.
  * - Button "Gold": stone button with gold lettering, for the main call to action.
  * - Separator "Ornament": the client's silver flourish instead of a line.
  * - Paragraph "Notice": a yellow system message line ("[Notice] ..." in game).
@@ -31,6 +33,7 @@ function openmu_classic_block_styles(): void {
 			'mu-window'    => _x( 'Game window', 'block style', 'openmu-classic' ),
 			'mu-inset'     => _x( 'Inset', 'block style', 'openmu-classic' ),
 			'item-tooltip' => _x( 'Item tooltip', 'block style', 'openmu-classic' ),
+			'steps'        => _x( 'Numbered steps', 'block style', 'openmu-classic' ),
 		),
 		'core/button'    => array(
 			'gold' => _x( 'Gold', 'block style', 'openmu-classic' ),
@@ -67,7 +70,7 @@ function openmu_classic_block_styles(): void {
 add_action( 'init', 'openmu_classic_block_styles' );
 
 /**
- * Pattern category for the theme's insertable patterns (game window, item tooltip, notice, classes).
+ * Pattern category for the theme's insertable patterns (game window, item tooltip, notice, classes, download options).
  */
 function openmu_classic_pattern_category(): void {
 	register_block_pattern_category( 'openmu-classic', array( 'label' => _x( 'MU Online', 'pattern category', 'openmu-classic' ) ) );

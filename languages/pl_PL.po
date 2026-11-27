@@ -80,52 +80,52 @@ msgstr "Offline"
 msgid "server"
 msgstr "serwer"
 
-#: inc/block-styles.php:31
+#: inc/block-styles.php:33
 msgctxt "block style"
 msgid "Game window"
 msgstr "Okno gry"
 
-#: inc/block-styles.php:32
+#: inc/block-styles.php:34
 msgctxt "block style"
 msgid "Inset"
 msgstr "Wgłębienie"
 
-#: inc/block-styles.php:33
+#: inc/block-styles.php:35
 msgctxt "block style"
 msgid "Item tooltip"
 msgstr "Opis przedmiotu"
 
-#: inc/block-styles.php:36
+#: inc/block-styles.php:39
 msgctxt "block style"
 msgid "Gold"
 msgstr "Złoty"
 
-#: inc/block-styles.php:39
+#: inc/block-styles.php:42
 msgctxt "block style"
 msgid "Ornament"
 msgstr "Ornament"
 
-#: inc/block-styles.php:42
+#: inc/block-styles.php:45
 msgctxt "block style"
 msgid "Notice"
 msgstr "Komunikat [Notice]"
 
-#: inc/block-styles.php:45
+#: inc/block-styles.php:48
 msgctxt "block style"
 msgid "Jewels"
 msgstr "Klejnoty"
 
-#: inc/block-styles.php:48
+#: inc/block-styles.php:51
 msgctxt "block style"
 msgid "Framed"
 msgstr "W ramce"
 
-#: inc/block-styles.php:51
+#: inc/block-styles.php:54
 msgctxt "block style"
 msgid "Game table"
 msgstr "Tabela z gry"
 
-#: inc/block-styles.php:73
+#: inc/block-styles.php:76
 msgctxt "pattern category"
 msgid "MU Online"
 msgstr "MU Online"
@@ -193,7 +193,7 @@ msgstr "Mini gry"
 msgid "Commands"
 msgstr "Komendy"
 
-#: blocks/account/render.php:32
+#: blocks/account/render.php:38
 #: inc/site-setup.php:30
 msgid "Account"
 msgstr "Konto"
@@ -424,15 +424,15 @@ msgctxt "Pattern title"
 msgid "Left sidebar"
 msgstr "Lewy panel"
 
-#: blocks/account/render.php:82
+#: blocks/account/render.php:88
 msgid "One account for the game and this site: log in to see your characters or change your password."
 msgstr "Jedno konto do gry i na stronę: zaloguj się, żeby zobaczyć swoje postacie albo zmienić hasło."
 
-#: blocks/account/render.php:84
+#: blocks/account/render.php:90
 msgid "Log in"
 msgstr "Zaloguj"
 
-#: blocks/account/render.php:86
+#: blocks/account/render.php:92
 msgid "Register"
 msgstr "Rejestracja"
 
@@ -683,27 +683,27 @@ msgid "Harmony gold (game; plugin captions)"
 msgstr "Złoto Harmony (gra; podpisy wtyczki)"
 
 #. translators: %s: login name of the player.
-#: blocks/account/render.php:38
+#: blocks/account/render.php:44
 #, php-format
 msgid "Logged in as %s"
 msgstr "Zalogowano jako %s"
 
 #. translators: 1: character class, 2: character level.
-#: blocks/account/render.php:59
+#: blocks/account/render.php:65
 #, php-format
 msgid "%1$s, level %2$s"
 msgstr "%1$s, poziom %2$s"
 
-#: blocks/account/render.php:70
+#: blocks/account/render.php:76
 msgid "No characters yet: create one in the game."
 msgstr "Nie masz jeszcze postaci: stwórz ją w grze."
 
-#: blocks/account/render.php:73
+#: blocks/account/render.php:79
 #: blocks/hero/render.php:26
 msgid "My account"
 msgstr "Moje konto"
 
-#: blocks/account/render.php:77
+#: blocks/account/render.php:83
 msgid "Log out"
 msgstr "Wyloguj"
 
@@ -938,3 +938,76 @@ msgstr "Liczba aktualności"
 #: assets/js/editor-blocks.js:75
 msgid "Players for a full orb"
 msgstr "Graczy na pełną kulę"
+
+#: inc/block-styles.php:36
+msgctxt "block style"
+msgid "Numbered steps"
+msgstr "Kroki numerowane"
+
+#: patterns/download-options.php
+msgctxt "Pattern title"
+msgid "Download options"
+msgstr "Opcje pobierania"
+
+#: patterns/download-options.php
+msgctxt "Pattern description"
+msgid "One inset per way to get the game: the launcher (Linux and Windows) and the full client for Linux and for Windows. Put your download address on each button and delete the options you don't offer."
+msgstr "Jedna ramka na każdy sposób zdobycia gry: launcher (Linux i Windows) oraz pełny klient dla Linuksa i dla Windows. Wpisz w każdy przycisk swój adres pobierania i usuń opcje, których nie oferujesz."
+
+#: patterns/download-options.php:15
+msgid "Pick one. All of them connect to the same server."
+msgstr "Wybierz jedno. Wszystkie łączą się z tym samym serwerem."
+
+#: patterns/download-options.php:22
+msgid "Launcher"
+msgstr "Launcher"
+
+#: patterns/download-options.php:25
+msgid "Installs the game and keeps it up to date"
+msgstr "Instaluje grę i dba o jej aktualizacje"
+
+#: patterns/download-options.php:25
+msgid "System: Linux and Windows"
+msgstr "System: Linux i Windows"
+
+#: patterns/download-options.php:28
+msgid "Recommended for most players"
+msgstr "Polecany dla większości graczy"
+
+#: patterns/download-options.php:33
+msgid "Download the launcher"
+msgstr "Pobierz launcher"
+
+#: patterns/download-options.php:42
+msgid "Full client: Linux"
+msgstr "Pełny klient: Linux"
+
+#: patterns/download-options.php:45
+#: patterns/download-options.php:65
+msgid "The whole game in one archive"
+msgstr "Cała gra w jednym archiwum"
+
+#: patterns/download-options.php:45
+msgid "System: 64-bit Linux"
+msgstr "System: Linux 64-bit"
+
+#: patterns/download-options.php:48
+#: patterns/download-options.php:68
+msgid "For players who update by hand"
+msgstr "Dla graczy, którzy aktualizują ręcznie"
+
+#: patterns/download-options.php:53
+msgid "Download for Linux"
+msgstr "Pobierz dla Linuksa"
+
+#: patterns/download-options.php:62
+msgid "Full client: Windows"
+msgstr "Pełny klient: Windows"
+
+#: patterns/download-options.php:65
+msgid "System: Windows 10 or newer"
+msgstr "System: Windows 10 lub nowszy"
+
+#: patterns/download-options.php:73
+msgid "Download for Windows"
+msgstr "Pobierz dla Windows"

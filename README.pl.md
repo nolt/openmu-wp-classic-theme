@@ -77,14 +77,14 @@ Motyw przekazuje `openmu-client/` wtyczce OpenMU WP Connect przez jej filtr
 
 | Co | Gdzie |
 |---|---|
-| Okno gry, Wgłębienie, Opis przedmiotu | blok Grupa > Style |
+| Okno gry, Wgłębienie, Opis przedmiotu, Kroki numerowane | blok Grupa > Style |
 | Złoty | blok Przycisk > Style |
 | Ornament | blok Separator > Style |
 | Komunikat [Notice] | blok Akapit > Style |
 | Klejnoty | blok Lista > Style |
 | W ramce | blok Obrazek > Style |
 | Tabela z gry | blok Tabela > Style |
-| Okno gry, Opis przedmiotu, Komunikat, Okno klas | Wzorce > MU Online |
+| Okno gry, Opis przedmiotu, Komunikat, Okno klas, Opcje pobierania | Wzorce > MU Online |
 | Nagłówek z ekranu logowania, linia komunikatów, kule serwera, klasy postaci, okno konta | bloki w kategorii *Motyw* |
 
 Paleta ma kolory tekstu z gry (zieleń Excellent, błękit opcji, żółć komunikatów, czerwień

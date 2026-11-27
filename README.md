@@ -77,14 +77,14 @@ filter. If you have your own files in the plugin's folder
 
 | What | Where |
 |---|---|
-| Game window, Inset, Item tooltip | Group block > Styles |
+| Game window, Inset, Item tooltip, Numbered steps | Group block > Styles |
 | Gold | Button block > Styles |
 | Ornament | Separator block > Styles |
 | Notice | Paragraph block > Styles |
 | Jewels | List block > Styles |
 | Framed | Image block > Styles |
 | Game table | Table block > Styles |
-| Game window, Item tooltip, Notice, Classes window | Patterns > MU Online |
+| Game window, Item tooltip, Notice, Classes window, Download options | Patterns > MU Online |
 | Login screen header, notice line, server orbs, class roster, account window | blocks in the *Theme* category |
 
 The palette has the game's text colours (Excellent green, Option blue, Notice yellow, Requirement
